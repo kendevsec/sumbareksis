@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sumbareksis - Informasi Aktual, Terpercaya & Menginspirasi.">
+  <meta name="theme-color" content="#0b3d91"><title>Sumbareksis — Portal Berita</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap topinner"><span>● SUMBAREKSIS · Informasi Aktual, Terpercaya & Menginspirasi</span><span id="today"></span></div></div>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./"><span class="brand-mark">S</span><span><b>SUMBAR<span>EKSIS</span></b><small>JEMBATAN HATI · MEMBANGUN SUMBAR MADANI</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="mainNav"><a class="active" href="./">Beranda</a><a href="#terbaru">Terbaru</a><a href="#kategori">Kategori</a><a href="#populer">Populer</a><a href="#tentang">Tentang</a></nav>
+    <form class="search" id="searchForm"><input id="searchInput" placeholder="Cari berita..." aria-label="Cari berita"><button aria-label="Cari">⌕</button></form>
+  </div></header>
+  <main class="wrap">
+    <section class="breaking"><b>BREAKING NEWS</b><span id="breakingText">Informasi terkini dari Sumbareksis</span></section>
+    <section class="hero-grid"><article class="hero" id="hero"><div class="hero-shade"><span class="pill">BERITA PILIHAN</span><h1>Informasi Aktual, Terpercaya & Menginspirasi</h1><p>Portal berita nasional dan internasional dengan perhatian pada kabar daerah.</p></div></article><aside class="side-panel"><div class="section-head"><h2>Berita Populer</h2><span>TERKINI</span></div><div id="popularList" class="compact-list"><p class="muted">Memuat berita populer...</p></div></aside></section>
+    <section id="kategori" class="section"><div class="section-head"><h2>Jelajahi Kategori</h2></div><div id="categoryList" class="category-grid"></div></section>
+    <section id="terbaru" class="section"><div class="section-head"><h2>Berita Terbaru</h2><span id="resultCount"></span></div><div id="articleGrid" class="article-grid"><p class="muted">Memuat artikel...</p></div></section>
+    <section id="populer" class="section"><div class="section-head"><h2>Pilihan Sumbareksis</h2></div><div id="featuredGrid" class="article-grid"></div></section>
+    <section id="tentang" class="about"><div><span class="eyebrow">TENTANG KAMI</span><h2>Sumbareksis</h2><p>Jembatan Hati · Membangun Sumbar Madani. Menyajikan informasi aktual, terpercaya, dan menginspirasi untuk pembaca di Indonesia dan dunia.</p></div><a class="button light" href="mailto:redaksi@sumbareksis.id">Hubungi Redaksi</a></section>
+  </main>
+  <footer><div class="wrap footer-inner"><div><b>SUMBAREKSIS</b><p>Jembatan Hati · Membangun Sumbar Madani</p></div><div><a href="#tentang">Tentang</a><a href="mailto:redaksi@sumbareksis.id">Kontak</a><a href="privacy.html">Privasi</a><a href="admin/">Admin</a></div><small>© <span id="year"></span> Sumbareksis. Hak cipta dilindungi.</small></div></footer>
+  <dialog id="articleDialog" class="article-dialog"><button class="dialog-close" id="closeDialog">×</button><div id="articleDetail"></div></dialog>
+  <script type="module" src="js/public.js"></script>
+</body></html>
